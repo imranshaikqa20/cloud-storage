@@ -1,0 +1,161 @@
+
+Caliber is an auditing application used to verify letters sent to members, ensuring they are accurate and compliant before dispatch. It has multiple roles like Coordinator, Reviewer, and Review-the-Reviewer for multi-level approval. I was responsible for both manual and API testing—validating workflows, role-based access, letter formats, and backend API responses using Postman/Rest Assured, along with defect tracking in JIRA and SQL-based data verification."
+
+
+1. Start with the project’s business context
+
+"Caliber is an internal auditing application developed for auditing letters that are sent to members. The main objective is to ensure that every generated letter—whether it’s a notification, reminder, or compliance communication—is accurate, complete, and adheres to business rules before being sent out. This helps the organization maintain compliance, avoid communication errors, and improve member satisfaction."
+
+2. Mention the user roles & workflow
+
+_"The application supports multiple user roles:
+
+Coordinator: Uploads or initiates the letter for review.
+
+Reviewer: Reviews the content, formatting, and accuracy of the letter against the business rules.
+
+Review-the-Reviewer: Performs a second-level quality check on the reviewer’s work to ensure no errors were missed before final approval.
+This multi-level approval workflow ensures high accuracy and accountability."_
+
+3. Your involvement as a Manual & API Tester
+
+_"My role was to validate the application both at the UI level and API level:
+
+Manual Testing: Verified the letter creation, workflow transitions between roles, approval/rejection processes, and UI validations. Also checked role-based access and permissions.
+
+API Testing (Postman / Rest Assured): Validated backend APIs responsible for fetching letter data, updating review status, and sending final approval. This included checking response codes, payload data accuracy, and integration with the letter generation module.
+
+Worked closely with developers to log and retest defects in JIRA and ensured proper closure after fixes."_
+
+4. Challenges you handled
+
+"One challenge was handling different letter formats and ensuring special characters, placeholders, and member-specific data were displayed correctly. Another was validating that rejected letters were not sent to members but returned to the coordinator for corrections. For APIs, we had to ensure data integrity across multiple calls and environments."
+
+5. Technologies & tools
+
+_"Technologies/Tools used:
+
+Manual Testing: Functional testing, UI testing, Role-based testing, Regression
+
+API Testing: Postman / Rest Assured
+
+Defect Tracking: JIRA
+
+Documentation: Confluence, Excel Test Cases
+
+Database: SQL for backend data validation"_
+
+If you explain it this way, you’ll cover:
+✔ Business understanding
+✔ Workflow clarity
+✔ Your exact contribution
+✔ Technical expertise
+✔ Problem-solving examples
+
+
+
+===============
+In my previous project, I worked on an application called Caliber, which is used to audit all letters sent to members. The idea is to make sure every letter is accurate, compliant, and sent to the right person. The system has multiple roles — the Coordinator uploads or initiates the letter, the Reviewer checks it for accuracy, and then a Review-the-Reviewer does a final quality check.
+
+My role was to test the application end-to-end, both manually and through API testing. I validated workflows, role permissions, letter formats, and integration points. I also tested backend APIs using Postman and Rest Assured, tracked bugs in JIRA, and used SQL to verify database entries. It was all about ensuring no incorrect communication went out to members."*
+
+
+
+=====================
+1. What kind of testing did you perform in this project?
+
+Answer:
+"I performed functional testing, regression testing, role-based access testing, and UI validation for the application. On the API side, I validated request/response payloads, status codes, and integration points using Postman and Rest Assured. I also performed database testing using SQL to ensure data accuracy."
+
+2. How did you test the different roles like Coordinator, Reviewer, and Review-the-Reviewer?
+
+Answer:
+"I created separate login credentials for each role and tested scenarios for creating, reviewing, rejecting, and approving letters. For each transition, I verified that only the correct role could perform the next action. I also checked email/notification triggers at each stage."
+
+3. Can you explain a challenging defect you found?
+
+Answer:
+"One major defect I found was that rejected letters were still appearing in the ‘Approved’ list due to a backend API incorrectly updating the status. This could have led to wrong letters being sent to members. I logged the issue in JIRA, worked with the developer to reproduce it, and validated the fix after deployment."
+
+4. How did you perform API testing for this project?
+
+Answer:
+"For APIs, I used Postman for initial validations like status codes, headers, and payload data. Later, I automated API validations using Rest Assured integrated with TestNG, so regression checks could be run quickly. I also verified database updates after API calls using SQL queries."
+
+5. What tools did you use for defect tracking and documentation?
+
+Answer:
+"I used JIRA for logging and tracking defects, Confluence for project documentation, and Excel for maintaining test case status reports."
+
+6. How did you ensure test coverage for this application?
+
+Answer:
+"I created detailed test scenarios for all workflows, covering both positive and negative cases. I also used traceability to link each test case to specific requirements, ensuring nothing was missed."
+
+7. If the API returns an incorrect payload, how would you approach debugging?
+
+Answer:
+"I would first verify the API request parameters and headers, then check if the issue occurs consistently or intermittently. Next, I’d compare the response with the database to see if the backend data itself is wrong. If needed, I’d share the request/response logs with the developer for further analysis."
+
+If you want, I can also prepare a full mock interview Q&A sheet specifically for your Caliber project so you can answer instantly without thinking on the spot.
+That way, you’ll sound like you’ve worked on it for years.
+=======================================================================
+
+SQL-based Data Verification in Caliber
+
+Letter Creation Validation
+
+When the Coordinator uploads or initiates a letter, verify in the database that a new record is created in the letters table with the correct Letter ID, Member ID, creation date, and initial status (e.g., “Pending Review”).
+
+Example Query:
+
+SELECT letter_id, member_id, status, created_date
+FROM letters
+WHERE letter_id = 'L12345';
+
+
+Role-based Workflow Updates
+
+After a Reviewer or Review-the-Reviewer changes the letter’s status (Approved, Rejected, Sent), check the database to ensure the status and timestamps are updated correctly.
+
+Example Query:
+
+SELECT status, reviewed_by, reviewed_date
+FROM letters
+WHERE letter_id = 'L12345';
+
+
+Data Integrity Checks
+
+Verify that member-specific fields like name, address, and placeholders in the letter are correctly pulled from the members table into the final generated letter.
+
+Example Query:
+
+SELECT name, address
+FROM members
+WHERE member_id = 'M56789';
+
+
+API & DB Sync Verification
+
+When testing APIs, ensure that the data returned in API responses matches what is stored in the database. This helps detect issues where the UI or API shows incorrect data.
+
+Audit Trail Verification
+
+Check that all actions (create, review, reject, approve) are logged in the audit_logs table with correct user role, action, and timestamp.
+
+Example Query:
+
+SELECT action, performed_by, role, action_timestamp
+FROM audit_logs
+WHERE letter_id = 'L12345'
+ORDER BY action_timestamp;
+
+
+If you explain it this way, you’ll show the interviewer that:
+
+You know where to check in the database.
+
+You understand why backend verification is important.
+
+You can link it to both manual and API testing.

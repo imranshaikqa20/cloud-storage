@@ -1,0 +1,36 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cloud_storage
+    username: postgres
+    password: ********
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 50MB
+      file-size-threshold: 2KB
+
+server:
+  port: 8080
+
+# ===============================
+# File Storage Location
+# ===============================
+file:
+  upload-dir: uploads
+
+# ===============================
+# JWT Configuration
+# ===============================
+jwt:
+  secret: SecretKey
+  expiration: 86400000

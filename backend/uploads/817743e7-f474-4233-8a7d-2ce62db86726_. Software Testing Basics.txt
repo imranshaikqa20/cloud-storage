@@ -1,0 +1,71 @@
+. Software Testing Basics
+Definition: Process of verifying and validating a software application to ensure it meets the business and technical requirements.
+
+Purpose: To find defects and ensure the quality of the product.
+
+🔹 2. Types of Testing
+Functional Testing: Validates business requirements (e.g., login functionality).
+
+Non-Functional Testing: Checks performance, usability, security, etc.
+
+Regression Testing: Ensure new code doesn't break existing features.
+
+Retesting: Testing a bug again after it has been fixed.
+
+Smoke Testing: Initial check to see if the application is stable.
+
+Sanity Testing: Quick test to ensure specific functionalities are working.
+
+Exploratory Testing: Unscripted testing to discover unknown issues.
+
+Ad-hoc Testing: Informal testing without any planning or documentation.
+
+🔹 3. Software Development Life Cycle (SDLC)
+Phases: Requirement → Design → Development → Testing → Deployment → Maintenance
+
+Testers are involved during the Requirement and Testing phases.
+
+🔹 4. Software Testing Life Cycle (STLC)
+Phases of testing:
+
+Requirement Analysis
+
+Test Planning
+
+Test Case Design
+
+Test Environment Setup
+
+Test Execution
+
+Test Closure
+
+🔹 5. Test Case & Test Scenario
+Test Scenario: High-level documentation of what to test.
+
+Test Case: Step-by-step instructions to validate a particular feature.
+
+Includes: Test Steps, Expected Result, Actual Result, Status (Pass/Fail)
+
+🔹 6. Defect Life Cycle / Bug Life Cycle
+New → Assigned → Open → Fixed → Retest → Verified → Closed
+
+If not fixed properly: Reopened
+
+🔹 7. Severity vs Priority
+Severity: Impact of the defect on the application (Critical, Major, Minor).
+
+Priority: Urgency to fix the defect (High, Medium, Low).
+
+🔹 8. Static vs Dynamic Testing
+Static: Review without executing the code (e.g., reviewing documents).
+
+Dynamic: Execution of test cases to find defects.
+
+🔹 9. Test Environment
+Setup of software, hardware, and network configuration where testing is done.
+
+🔹 10. Entry and Exit Criteria
+Entry Criteria: Conditions to start testing.
+
+Exit Criteria: Conditions to stop testing (e.g., all test cases passed, no critical bugs).

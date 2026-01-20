@@ -1,0 +1,337 @@
+Difference between Verification and Validation
+
+👉 Answer (as 3+ exp tester):
+“Verification is about checking whether we are building the product right, like reviewing requirement documents, design, or test cases without executing the application. Validation is checking whether we are building the right product, which means actually executing the application and verifying that it meets business requirements. For example, reviewing SRS is Verification, but executing a login test case is Validation.”
+
+2. Difference between Test Case, Test Scenario, and Test Condition
+
+👉 Answer:
+“In my experience,
+
+A Test Case is a detailed step-by-step instruction to validate a specific functionality with input, action, and expected result.
+
+A Test Scenario is a high-level description of what needs to be tested.
+
+A Test Condition is a requirement or rule to be validated.
+For example, ‘Verify login with valid credentials’ is a test case, ‘Login functionality testing’ is a test scenario, and ‘System should allow only registered users to log in’ is a test condition.”
+
+3. How do you write effective test cases? Give examples.
+
+👉 Answer:
+“I write test cases by clearly understanding the requirements, keeping them simple, and covering both positive and negative flows. I always include test case ID, title, pre-conditions, steps, test data, and expected results.
+
+For example:
+
+Test Case ID: TC_001
+
+Title: Verify login with valid credentials
+
+Pre-condition: User should be registered
+
+Steps: Enter username, password, click Login
+
+Expected Result: User should be navigated to dashboard.”
+
+4. What is RTM (Requirement Traceability Matrix)? Why is it important?
+
+👉 Answer:
+“RTM is a document that maps each requirement with its corresponding test cases. I have used RTM to make sure every requirement is tested and nothing is missed. It also helps in impact analysis when requirements change. For example, in my last project, we maintained RTM in Excel to ensure 100% test coverage.”
+
+5. Difference between Severity and Priority with real-life examples
+
+👉 Answer:
+“Severity tells us how much a defect impacts the application’s functionality, while Priority tells us how urgently it should be fixed.
+
+High Severity, Low Priority: Spelling mistake in the application name on homepage.
+
+Low Severity, High Priority: Company logo missing on homepage – doesn’t break functionality but client will ask to fix it immediately.
+
+High Severity, High Priority: Login button not working – it blocks all users, so must be fixed immediately.”
+
+Low Severity, Low Priority –alignment issue in the last paragraph
+
+6. What are Entry and Exit criteria in STLC?
+
+👉 Answer:
+“In STLC, Entry criteria are conditions that should be met before testing starts, like requirement documents finalized, test cases prepared, and test environment ready.
+Exit criteria are conditions to stop testing, like all test cases executed, major defects fixed, and test summary report submitted. In my projects, we used exit criteria before moving to UAT or production deployment.”
+
+7. Types of testing you have worked on
+
+👉 Answer:
+“In my 3+ years of experience, I have worked on multiple types of testing:
+
+Functional Testing → Validating features against requirements.
+
+Regression Testing → Ensuring new changes didn’t break existing functionality.
+
+Sanity Testing → Quick check on a particular module before detailed testing.
+
+Smoke Testing → Basic check of application stability before full testing.
+
+Ad-hoc Testing → Performed without documentation using domain knowledge.
+
+UAT → Supported client in User Acceptance Testing by preparing test data and retesting fixes.”
+
+✨ These answers are ready to speak in interviews.
+
+
+
+
+
+1. Explain SDLC and STLC in your own words.
+
+👉 Answer:
+“In simple words, SDLC (Software Development Life Cycle) defines the complete process of developing software – from gathering requirements, designing, coding, testing, deployment, to maintenance.
+
+STLC (Software Testing Life Cycle) is specific to the testing phase. It includes requirement analysis, test planning, test case design, environment setup, test execution, defect reporting, and test closure.
+
+In my projects, SDLC and STLC ran in parallel – for example, while developers were coding, we were preparing test cases and test data.”
+
+2. Which model (Agile, V-Model, Waterfall) you have worked in? Explain with your project.
+
+👉 Answer:
+“I have mainly worked in the Agile Scrum model. In my last project, we had 2-week sprints. Business requirements were broken into user stories, and each story had acceptance criteria. I was involved from the beginning – reviewing stories, preparing test cases, and testing within the sprint.
+
+I also have exposure to the V-Model, where we used to map each development phase with testing activities, like writing test cases during design review. Agile gave me more continuous interaction with developers and business teams, while V-Model was more structured and document-heavy.”
+
+3. How do you participate in Agile ceremonies (Daily Standups, Sprint Planning, Retrospective)?
+
+👉 Answer:
+“In Daily Standups, I update what I tested yesterday, what I plan today, and highlight blockers.
+In Sprint Planning, I review user stories, clarify doubts, and provide test effort estimation.
+In Retrospectives, I share feedback on what went well and what can be improved – for example, if we faced environment downtime, I would suggest monitoring or backup plans.
+I also participate in Sprint Demos where we showcase tested features to stakeholders.”
+
+4. How do you prepare test estimation for a requirement?
+
+👉 Answer:
+“For estimation, I usually break down the requirement into smaller tasks – like requirement analysis, test case writing, test data preparation, test execution, defect retesting, and regression.
+
+Then I assign effort (in hours or story points) for each task based on complexity and past experience. I also consider buffer time for defect fixing and re-testing.
+
+For example, in a login module story, I estimated 2 hours for analysis, 4 hours for writing and reviewing test cases, 6 hours for execution, and 2 hours for regression testing.”
+
+5. What are the phases of defect life cycle? Explain with your project.
+
+👉 Answer:
+“The typical phases of a Defect Life Cycle are:
+
+New → Tester raises a defect.
+
+Assigned → Lead/Manager assigns it to a developer.
+
+Open/In Progress → Developer starts fixing it.
+
+Fixed → Developer marks it as fixed.
+
+Retest → Tester retests the fix.
+
+Closed → If working fine, tester closes it.
+
+Reopened → If issue persists, it’s reopened.
+
+Deferred/Rejected → If not valid or planned for later release.
+
+In my last project, I reported defects in JIRA. For example, I raised a defect where the password reset email was not being triggered. It went through the above cycle – developer fixed it, I retested, and finally closed it.”
+
+
+
+
+
+
+
+1. If you have 1000 test cases and only 1 day to execute, how will you prioritize?
+
+👉 Answer:
+“In such cases, I prioritize based on business criticality and risk. I will first execute smoke and high-priority functional test cases that cover core business flows like login, payments, or order placement. Next, I will focus on areas impacted by recent changes. If time still allows, I’ll cover medium-priority cases. I always ensure at least the most critical functionalities are validated before release.”
+
+2. If a requirement is ambiguous, how will you handle it?
+
+👉 Answer:
+“If I come across an ambiguous requirement, my first step is to discuss with the Business Analyst or Product Owner to get clarification. If clarification is delayed, I will raise it in our defect tracking or requirement discussion tool like JIRA so there is proper visibility. I also make sure to document assumptions until final clarification, so the team is aligned.”
+
+3. Suppose a critical defect is found at the end of a release cycle, what will you do?
+
+👉 Answer:
+“If I find a critical defect late in the cycle, I immediately log the defect, prioritize it, and inform the developer and project manager with impact details. I also provide supporting evidence like screenshots or logs to highlight severity. Depending on the business decision, either a fix will be deployed as a hotfix, or release may be delayed. My role is to ensure the stakeholders are aware of the risk before go-live.”
+
+4. If developer says ‘this is not a bug’, how do you convince them?
+
+👉 Answer:
+“If a developer says it’s not a bug, I always provide clear evidence like test steps, expected vs actual results, screenshots, and requirement reference. I also refer to the requirement document or acceptance criteria to show that behavior is not as expected. If it’s still debatable, I involve the Business Analyst or Product Owner for final confirmation. This way, the discussion is fact-based, not opinion-based.”
+
+5. How do you decide when to stop testing?
+
+👉 Answer:
+“We usually stop testing when exit criteria are met. That means: all planned test cases are executed, critical defects are fixed, no blocker issues are open, and test coverage is achieved as per RTM. Sometimes deadlines or business decisions can force early closure, but in that case, I always share a Test Summary Report with risks clearly mentioned.”
+
+6. How do you ensure complete test coverage?
+
+👉 Answer:
+“To ensure complete test coverage, I always create and maintain an RTM (Requirement Traceability Matrix) mapping each requirement to corresponding test cases. I also review test cases with peers to avoid gaps, and run a combination of positive, negative, boundary, and regression tests. In Agile projects, I verify each user story against acceptance criteria to ensure nothing is missed.”
+
+
+
+
+1. Which defect tracking tools have you used (Jira, Bugzilla, QC, etc.)?
+
+👉 Answer:
+“In my projects, I have mainly used JIRA for defect tracking and test management. I also have basic exposure to Bugzilla. In JIRA, I used to log defects, link them with user stories or test cases, track their status, and retest once fixed. The dashboards and filters in JIRA helped me track defect metrics for reporting.”
+
+2. How do you log a defect? What details should be included?
+
+👉 Answer:
+“When I log a defect, I make sure it is clear and reproducible. I include the following details:
+
+Defect ID (auto-generated in tool)
+
+Summary/Title – short description of the issue
+
+Steps to Reproduce – step-by-step instructions
+
+Expected Result vs Actual Result
+
+Severity and Priority
+
+Environment details (like QA/Prod, browser, OS)
+
+Attachments – screenshots, logs, or video for proof
+
+For example, in my last project, I logged a defect where the ‘Reset Password’ link was not working. I attached screenshots, mentioned browser details, and mapped it to the respective requirement.”
+
+3. How do you track and monitor the status of defects?
+
+👉 Answer:
+“I track defects daily through JIRA dashboards and filters. I check open and in-progress defects, follow up with developers in standups, and retest once they are fixed. I also update the defect status after retesting.
+
+At the end of the sprint or release, I generate a defect report that includes defect count by severity, open vs closed status, and defect aging, which helps in decision-making.”
+
+4. What are the different statuses of a bug in your project?
+
+👉 Answer:
+“In my project, we followed these typical defect statuses:
+
+New – When a tester logs a defect.
+
+Assigned – Lead/Manager assigns it to a developer.
+
+Open/In Progress – Developer starts fixing.
+
+Fixed – Developer marks it fixed.
+
+Retest – Tester verifies the fix.
+
+Closed – If the defect is resolved successfully.
+
+Reopened – If the issue still exists after fix.
+
+Rejected/Not a Bug – If the defect is invalid.
+
+Deferred – Fix is postponed for a future release.
+
+For example, in one of my projects, a UI alignment defect was marked as Deferred because it was not critical for that release.”
+
+
+
+1. What is API Testing and why is it important?
+
+👉 Answer:
+“API Testing is a type of software testing where we validate the request and response at the API layer without using the UI. It checks whether the APIs return correct data, handle errors properly, and meet performance expectations.
+
+It is important because APIs are the backbone of applications – especially in microservices. Testing APIs early helps identify defects faster, ensures integration between services, and saves time compared to only UI testing.”
+
+2. Have you worked with Postman? How do you validate responses?
+
+👉 Answer:
+“Yes, I have worked with Postman for API testing. I usually validate responses in these ways:
+
+Status Code → e.g., 200 for success, 404 for not found, 500 for server error.
+
+Response Body → Check if the JSON/XML response contains correct fields and values as per requirements.
+
+Headers → Validate content-type, authorization tokens, etc.
+
+Response Time → Ensure performance is within acceptable limits.
+
+For example, in a Login API, I validate if the status code is 200, the token is generated in response, and response time is under 2 seconds.”
+
+3. Difference between PUT, POST, GET, DELETE methods.
+
+👉 Answer:
+“In REST APIs:
+
+GET → Used to retrieve data. Example: Get user details by ID.
+
+POST → Used to create a new resource. Example: Add a new user.
+
+PUT → Used to update an existing resource completely. Example: Update full user profile details.
+
+DELETE → Used to remove a resource. Example: Delete user by ID.
+
+In one of my projects, for the User Management module, I tested these methods – like POST for creating a user, GET to fetch user info, PUT to update user details, and DELETE to remove a user.”
+
+
+
+
+1. Explain your project workflow in detail.
+
+👉 Answer:
+“In my last project, we followed the Agile Scrum model with 2-week sprints. The workflow started with the Product Owner creating user stories in JIRA with acceptance criteria. As a tester, I participated in backlog refinement and sprint planning meetings to understand requirements.
+
+Once stories were finalized, I performed requirement analysis and identified test scenarios. Then I prepared test cases in Excel/JIRA and reviewed them with peers. After development, I executed test cases, logged defects in JIRA, and coordinated with developers for fixes. I also supported regression testing at the end of each sprint and participated in sprint demos to showcase working features to stakeholders.”
+
+2. What kind of testing did you perform in your project?
+
+👉 Answer:
+“In my projects, I performed:
+
+Functional Testing – validating each feature against requirements.
+
+Regression Testing – after every new build to ensure existing features work fine.
+
+Sanity & Smoke Testing – quick checks before full testing or deployment.
+
+Ad-hoc Testing – based on domain knowledge and intuition.
+
+API Testing – using Postman to validate backend APIs.
+
+UAT Support – assisting business users during User Acceptance Testing by preparing test data and validating fixes.”
+
+3. What kind of SQL queries you executed in your application?
+
+👉 Answer:
+“I used SQL queries mainly for backend database validation – to check whether data entered in the UI is correctly stored in the DB. I executed queries like:
+
+SELECT → To verify inserted records, e.g., SELECT * FROM Users WHERE UserID=101;
+
+JOINs → To validate data across multiple tables, e.g., joining Orders and Payments tables.
+
+COUNT / GROUP BY → To check number of records created, e.g., total users registered today.
+
+UPDATE/DELETE (only in lower environments) → For test data setup.
+
+For example, after placing an order in the application, I ran a query in the Orders table to confirm the order details were stored correctly.”
+
+4. What kind of challenges you faced in testing? How did you overcome them?
+
+👉 Answer:
+“Some challenges I faced were:
+
+Changing requirements – Requirements were updated frequently; I handled this by staying in close touch with the BA/PO and updating test cases accordingly.
+
+Environment issues – Sometimes the test environment was unstable; I raised it to DevOps and used downtime for test case preparation or SQL validation.
+
+Tight deadlines – In some sprints, we had limited time; I prioritized critical test cases and used risk-based testing to ensure major flows were tested first.
+
+Defect debates with developers – I overcame this by providing strong evidence like screenshots, logs, and requirement references.”
+
+5. How do you handle changing requirements?
+
+👉 Answer:
+“In Agile projects, changing requirements are common. Whenever requirements changed, I first discussed with the BA/PO to understand the updated acceptance criteria. Then I updated impacted test cases, test data, and RTM.
+
+If change requests came in the middle of the sprint, I highlighted the impact during daily stand-ups so the team could decide whether to include it in the current sprint or move it to the next one. I also performed impact analysis to identify what areas of regression were affected.”
+
+
+

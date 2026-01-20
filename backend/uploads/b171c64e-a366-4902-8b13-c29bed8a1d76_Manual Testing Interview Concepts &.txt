@@ -1,0 +1,145 @@
+Manual Testing Interview Concepts & Questions
+🔹 1. What is Software Testing?
+Answer: It is the process of verifying and validating that a software or application is defect-free, works as expected, and meets the requirements.
+
+
+🔹 2. Difference Between Verification and Validation
+Verification		
+Are we building the product right? 						  Validation
+                                                                        Are we building the right product?
+ 
+Checks whether the product is built correctly (process-oriented)	Checks whether the right product is built (product-oriented)
+Done during development phase                        			Done after development
+Example: Reviews, walkthroughs						Example: Testing, UAT
+
+🔹 3. What is the SDLC and STLC?
+SDLC (Software Development Life Cycle): Phases like Requirement → Design → Development → Testing → Deployment → Maintenance.
+
+STLC (Software Testing Life Cycle): Phases like Requirement Analysis → Test Planning → Test Case Design → Environment Setup → Test Execution → Closure.
+
+🔹 4. What is a Test Case?
+Answer: A test case is a document that describes an input, action, and expected outcome to verify a particular feature. 
+
+📝 Common Follow-Up: "Can you write a sample test case for a login page?"
+
+🔹 5. What is a Test Scenario?
+Answer: A high-level description of what to test (e.g., “Verify login functionality”).
+
+🔹 6. What is the Difference Between Test Case and Test Scenario? 
+Test Case							Test Scenario
+Detailed document with steps, data, expected result	 High-level idea of what to test
+Time-consuming to write	Quick and broad
+
+🔹 7. Bug Life Cycle (Defect Life Cycle)
+States: New → Assigned → Open → Fixed → Retest → Verified → Closed (or Reopen)
+
+📌 Follow-up: Explain each stage in your own words.
+
+🔹 8. Severity vs Priority
+Severity					Priority
+Impact of defect			Urgency to fix defect
+Set by tester				Set by developer/project manager
+
+Example Q: "If the login button is missing, what is the severity and priority?"
+
+🔹 9. Smoke vs Sanity Testing
+Smoke	                                     Sanity
+Basic test to check app is stable	Narrow test to check specific bug fix
+Done on every build	                 Done after minor changes
+
+🔹 10. Difference Between Regression and Retesting
+Retesting						Regression
+Testing the same bug after it's fixed	        Testing to ensure new changes didn’t break existing features
+Focused on the defect					Broader coverage
+
+🔹 11. Black Box vs White Box Testing
+Black Box	                  White Box
+No code knowledge needed	Code knowledge needed
+Done by testers	                  Done by developers
+
+🔹 12. What is Exploratory Testing?
+Answer: Testing carried out without any formal test case or plan; tester explores the application using their experience.
+
+🔹 13. What is a Requirement Traceability Matrix (RTM)?
+Answer: A document that maps test cases to requirements to ensure 100% test coverage.
+
+🔹 14. What is Ad-hoc Testing?
+Answer: Informal testing without planning or documentation, usually done when there is limited time.
+
+🔹 15. What is UAT (User Acceptance Testing)?
+Answer: Final testing performed by the end-user or client to accept the software before it goes live.
+
+
+
+
+
+
+
+
+
+Manual Testing Interview Cheat Sheet (with Short Answers)
+✅ 1. What is Manual Testing?
+Manual execution of test cases without automation tools to find defects in software.
+
+✅ 2. What is SDLC and STLC?
+SDLC: Phases of software development – Requirement, Design, Development, Testing, Deployment, Maintenance.
+
+STLC: Phases of software testing – Requirement Analysis, Test Planning, Test Case Development, Execution, Closure.
+
+✅ 3. What is a Test Case?
+A set of steps, input, expected result to validate a feature.
+
+✅ 4. What is a Test Scenario?
+A high-level description of what functionality needs to be tested.
+
+✅ 5. Verification vs Validation
+Verification: Are we building the product right?
+
+Validation: Are we building the right product?
+
+✅ 6. Severity vs Priority
+Severity: How serious the defect is (Impact).
+
+Priority: How soon it should be fixed (Urgency).
+
+✅ 7. Smoke vs Sanity Testing
+Smoke: Basic tests to check if build is stable.
+
+Sanity: Focused tests to verify bug fixes or new functionality.
+
+✅ 8. Regression vs Retesting
+Regression: Check that new code didn’t affect existing features.
+
+Retesting: Verify fixed defects work as expected.
+
+✅ 9. Bug Life Cycle
+New → Assigned → Open → Fixed → Retest → Verified → Closed/Reopen
+
+✅ 10. Black Box vs White Box Testing
+Black Box: No code knowledge, focus on functionality.
+
+White Box: Code-level testing (usually by developers).
+
+✅ 11. What is RTM?
+Requirement Traceability Matrix: Maps test cases to requirements.
+
+✅ 12. Exploratory Testing
+Unscripted testing based on tester’s knowledge & experience.
+
+✅ 13. Ad-hoc Testing
+Informal testing without documentation or planning.
+
+✅ 14. UAT (User Acceptance Testing)
+Testing done by client/end-user before final release.
+
+✅ 15. Test Plan
+A document outlining the testing scope, approach, resources, and schedule.
+
+
+TOP 3 Advantages of APi Testing 
+>Early Testing
+>ApI Testing is Faster than UI testing (loading)
+>ApI testing Bypass UI validations and Constrains
+
+ 
+

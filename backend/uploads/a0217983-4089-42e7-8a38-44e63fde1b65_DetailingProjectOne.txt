@@ -1,0 +1,27 @@
+https://reqres.in/
+
+
+https://www.youtube.com/playlist?list=PLsjUcU8CQXGGxjRWezDnzUYfY9SZub0lL
+
+
+
+
+Caliber is an auditing application used to verify letters sent to members, ensuring they are accurate before dispatch. This application supports multiple user roles like Coordinator, Reviewer, and Review-the-Reviewer for multi-level approval.
+
+->My role was to validate the application both at the UI level and API level:
+
+AT UI level: Verified the letter creation, workflow transitions between roles, approval/rejection processes, and UI validations.
+AT API level : Validated backend APIs responsible for fetching letter data, updating review status, and sending final approval. This included checking response codes, payload data accuracy, and integration with the letter generation module.
+
+
+
+
+
+
+
+
+
+
+I was responsible for both manual and API testing—validating workflows, role-based access, letter formats, and backend API responses using Postman/Rest Assured, along with defect tracking in JIRA and SQL-based data verification."
+
+

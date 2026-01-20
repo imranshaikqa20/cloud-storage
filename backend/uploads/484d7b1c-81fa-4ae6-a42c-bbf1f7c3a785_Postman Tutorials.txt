@@ -1,0 +1,41 @@
+Postman Tutorials
+
+commands
+=================
+
+TO run in CMD
+
+C:\Users\PC>newman run C:\Users\PC\Postman\files\Covid19.postman_collection.json
+====================================
+
+
+To run and get html form 
+
+C:\Users\PC>newman run C:\Users\PC\Postman\files\Covid19.Newpostman_collection -r html
+=====================
+
+To run and get html form for 3 itterations
+
+C:\Users\PC>newman run C:\Users\PC\Postman\files\Covid19.Newpostman_collection -r html -n 3
+=====================
+
+
+
+
+
+C:\Users\PC\Postman\files
+
+
+https://www.youtube.com/watch?v=BBQrv8RAG0Y&t=8857s
+
+
+
+https://www.youtube.com/watch?v=rFw2O_5_yYM
+
+another postman tutorial videos
+https://www.youtube.com/watch?v=CGX6DRNfS-E
+
+
+
+postman series
+https://www.youtube.com/playlist?list=PL6flErFppaj1gBVlGy8Lz5VpHkCfkFOXn

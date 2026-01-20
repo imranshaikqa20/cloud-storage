@@ -1,0 +1,78 @@
+Project #1: eCommerce Web Application Automation
+Client: ABC Retail Pvt Ltd
+Duration: Jan 2023 – Present
+Tools/Tech: Selenium, Java, TestNG, Maven, Jenkins, Git, Jira
+
+Project Description:
+Developed a Selenium-based automation framework for a web-based eCommerce application to test cart, checkout, and payment flows.
+
+
+https://www.youtube.com/watch?v=2yDLEgSTG_c
+
+
+Resume Bullet Sample:
+
+Developed a Selenium‑Java hybrid automation framework (POM‑based) to validate end‑to‑end eCommerce workflows—search, add to cart, checkout, and payment—integrated with TestNG and Maven, and executed via Jenkins CI pipelines.
+
+GitHub README (if applicable):
+
+Built a robust automation framework inspired by the YouTube tutorial on “End to End Selenium Hybrid Framework | E‑Commerce Project,” customized to support multiple shopping flows and integrated Jenkins for CI.
+
+
+
+
+project -2
+------------------------------------------------------------------------------------
+Project #2: Banking Web Portal – Customer Dashboard
+Client: XYZ Bank
+Duration: Aug 2021 – Dec 2022
+Tools/Tech: Selenium, Java, Cucumber (BDD), Rest Assured, Postman, Jenkins
+
+Project Description:
+Automated functional and API testing for an internal banking dashboard used by relationship managers.
+
+
+
+
+
+
+https://www.youtube.com/watch?v=aprMenLN8aY
+
+
+How you can leverage this video for your resume or portfolio:
+Element	Suggestion
+Resume Bullet	Developed Cucumber BDD-based automation suite using Java, integrating Rest Assured for API validation (GET/POST flows), parallel execution via Maven, with CI integration using Jenkins.
+Project Description	Built end-to-end automation covering both UI and API layers for internal relationship‑manager banking dashboard. Implemented feature files, step definitions, and REST API validations.
+GitHub README Snippet	Framework built following a Cucumber + Rest Assured hybrid approach, with Maven structured project, scenario-based feature files defined for dashboard actions, and Jenkins pipeline integration.
+
+
+
+
+
+
+https://www.youtube.com/@AutomationTestingInsider
+links
+
+https://www.youtube.com/watch?v=aprMenLN8aY
+https://www.youtube.com/watch?v=2yDLEgSTG_c
+
+
+
+new TestNG project
+https://www.youtube.com/watch?v=6lQICX9DnCQ
+
+https://www.youtube.com/watch?v=f4CFnI7nZU0
+
+
+
+https://www.youtube.com/playlist?list=PLZWJthbCqZCdBACx_diUIXhi1NhUKOv6f
+
+driver.findElement(By.xpath("//label[normalize-space()='No']"))
+
+tutorials nija.comm demo
+
+https://tutorialsninja.com/demo/
+https://www.youtube.com/watch?v=HJmnks4WRTU
+https://www.youtube.com/watch?v=HJmnks4WRTU
+
+https://www.youtube.com/playlist?list=PLsjUcU8CQXGH1ldHvxPPhzfZJ8VvjuU4E

@@ -1,0 +1,69 @@
+automation projects
+
+Shaik Imran  
+Email: imranshaikqa20@gmail.com 
+Phone: +91-9380713948
+
+Professional Summary
+Software Tester with 3.5 years of experience in Manual and automation testing, designing, developing, and executing test automation frameworks using Java, Selenium WebDriver, TestNG, and Maven. Strong background in both manual and automation testing across eCommerce and banking domains. Proficient in BDD using Cucumber, API testing with Rest Assured and Postman, and experienced in CI/CD integration with Jenkins. Adept in Agile methodologies with a focus on delivering high-quality software solutions.
+
+
+Technical Skills
+Automation Tools: Selenium WebDriver, TestNG, Cucumber
+Languages: Java, SQL
+API Testing: Postman, Rest Assured
+Frameworks: POM, Data-Driven, Hybrid, BDD
+Build/CI Tools: Maven, Jenkins, Git
+Test Management Tools: JIRA, TestRail
+Databases: MySQL, Oracle
+Others: Agile/Scrum, GitHub, ALM
+
+
+
+Professional Experience
+Automation Test Engineer
+
+Company: XYZ Technologies Pvt. Ltd., Hyderabad
+Duration: Jan 2023 – Present
+
+Project: eCommerce Web Application Automation
+Client: ABC Retail Pvt Ltd
+Environment: Java, Selenium, TestNG, Maven, Jenkins, Git, JIRA
+
+Project Description:
+Web-based application to handle shopping cart, checkout, payment gateway, and order history. The project focused on test automation of functional flows and improving regression test coverage.
+
+Responsibilities: - Developed a hybrid framework using Selenium WebDriver and TestNG. - Automated end-to-end test scenarios including product search, cart operations, and checkout. - Implemented Page Object Model (POM) for maintainability. - Integrated test suites into Jenkins for CI execution. - Participated in daily Agile ceremonies and reviewed user stories for test coverage. - Logged and tracked defects in JIRA, collaborated with dev team for resolution. - Prepared detailed test reports and maintained test documentation.
+ 
+QA Engineer (Manual + Automation)
+
+Company: ABC Solutions Pvt. Ltd., Bangalore
+Duration: Aug 2021 – Dec 2022
+
+Project: Banking Web Portal – Customer Dashboard
+Client: XYZ Bank
+Environment: Java, Selenium, Cucumber, Rest Assured, Postman, Jenkins
+
+Project Description:
+Internal banking application to manage customer accounts, transactions, and reports for bank employees and relationship managers. Covered both UI and API layers.
+
+Responsibilities: - Automated functional tests using Cucumber BDD and Selenium. - Developed feature files and reusable step definitions in Java. - Performed REST API validations using Rest Assured and Postman. - Wrote and executed manual test cases for modules with unstable UI. - Performed regression, smoke, and sanity testing cycles. - Contributed to Jenkins pipeline configuration for test execution. - Attended sprint demos, test case reviews, and retrospectives.
+
+
+Education
+Bachelor of Technology in Computer Science- JNTUA-2020
+
+
+
+
+
+Professional Keywords
+Selenium WebDriver, Automation Framework, Java, TestNG, Maven, Jenkins, Rest Assured, Postman, BDD, Cucumber, JIRA, Regression Testing, Agile, CI/CD, Git, Manual Testing, Smoke Testing, POM
+
+
+
+Skills: Manual Testing, API Testing
+Tools: Target Process, Agile process, Postman.
+Domains: Healthcare.
+Organization Name: Quesscrop, Appstix Technologies, Globussoft Technologies
+Location: Bangalore
